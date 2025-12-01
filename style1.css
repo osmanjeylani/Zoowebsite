@@ -1,0 +1,348 @@
+nav li a:hover  {
+    background-color: yellowgreen;
+    color: blue;
+}
+nav li a {
+    display: block;
+    color: rgb(15, 64, 1);
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    background-color: aquamarine;
+}
+
+.body{
+    background-color: #6f176c;
+}
+
+.valkommen {
+    color: rgba(73, 168, 194, 0.907);
+}
+.norden {
+    color: rgba(73, 168, 194, 0.907);
+}
+
+.lorem1 {
+    color: rgba(120, 58, 24, 0.907);
+}
+.attgora{
+    color: rgba(120, 58, 24, 0.907);
+}
+.lorem2 {
+    color: rgba(120, 58, 24, 0.907);
+}
+.varmat{
+    color: rgba(120, 58, 24, 0.907);
+}
+.varadjur {
+    color: rgba(120, 58, 24, 0.907);
+}
+.lorem3{
+    color: rgba(120, 58, 24, 0.907);
+}
+.ted1{
+    color: rgb(68, 68, 227);
+}
+.zipp1{
+    color: rgb(4, 52, 61);
+}
+.pedro{
+    color: rgb(11, 218, 87);
+}
+.Thomas{
+    color: rgb(47, 3, 3);
+}
+.karta{
+    color: rgb(38, 188, 146);
+}
+.nyhetsbrev{
+    color: rgb(226, 85, 106);
+}
+.info {
+    color: black;
+}
+
+li{
+    list-style-type: none;
+}
+
+
+.card{
+    /* float: left;  */
+    margin-right: 10px;
+    height: 256px;
+}
+
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #b4f974;
+}
+
+.hero{
+    height: 100vh;
+    width: 100%;
+    background-image: url("bakgrundsbild1.jpg");
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.hero.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+}
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease-out;
+}
+.hero-content h1{
+    font-size: 60px;
+    margin: 0;
+}
+.hero-content p{
+    font-size: 24px;
+    margin-top: 10px;
+}
+.scroll-down{
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%);
+    font-size: 32px;
+    color: white;
+    animation: bounce 1.5s infinite;
+}
+@keyframes fadeIn{
+    from { opacity: 0; transform: translate(-50%, -45%); }
+    to { opacity: 1; transform: translate(-50%, -50%); }
+}
+@keyframes bounce{
+    0%, 100% { transform: translate(-50%, 0);}
+    50% { transform: translate(-50%, -10px);}
+}
+
+
+
+.djur-tabell{
+    width: 50%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-size: 18px;
+    background-color: rgb(63, 150, 66);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.djur-tabell th{
+    background-color: #f1e2e2;
+    padding: 14px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 2px solid #bfbfbf;
+}
+.djur-tabell td{
+    padding: 14px;
+    border-bottom: 1px solid #e1e1e1;
+}
+.djur-tabell th:hover{
+    background-color: rgb(87, 177, 146);
+    transition: 0.3s;
+}
+.djur-tabell a{
+    color: blue;
+    text-decoration: underline;
+}
+.djur-tabell a:hover{
+    color: darkblue;
+}
+.djur-lista{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 40px;
+}
+.djur-info{
+    width: 40%;
+}
+.djur-info h2{
+    color: rgb(11, 181, 5);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+.djur-info p{
+    color: rgb(11, 181, 5);
+    font-size: 23px;
+    line-height: 1.6;
+}
+
+.kontakt-lista{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+.kontakt-text{
+    text-align: center;
+    color: white;
+}
+.kontakt-text p{
+    margin: 5px 0;
+}
+
+
+
+
+.image-container > ul {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+form{
+    max-width: 450px;
+    margin: 40px 0 4opx 40px;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+form input [type="text"],
+form input [type="number"],
+form input [type="email"] {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background-color: rgba(245, 244, 244, 0.85);
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus,
+form input[type="email"]:focus {
+    background-color: white;
+    box-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+form input[type="submit"] {
+    background: rgb(231, 241, 211);
+    color: black;
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.4s ease-in-out;
+}
+
+form input[type="submit"]:hover {
+    background: rgb(198, 240, 135);
+    transform: scale(1.02);
+}
+
+.karta{
+    position: left;
+}
+
+.info{
+    color: rgb(32, 193, 11);
+    position: left;
+}
+
+.biljett-knapp{
+    margin-top: 20px;
+    padding: 12px 28px;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: #ffcc00;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    font-weight: bold;
+}
+.biljett-knapp:hover{
+    background-color: #e6b800;
+    transform: scale(1.15);
+}
+.modal{
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(4px);
+    background: rgba(0, 0, 0, 0.5)
+}
+.modal-content{
+    background: white;
+    width: 400px;
+    margin: 120px auto;
+    padding: 25px;
+    border-radius: 12px;
+    position: relative;
+}
+.close{
+    position: absolute;
+    top: 8px;
+    right: 14px;
+    font-size: 28px;
+    cursor: pointer;
+}
+#biljett-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#biljett-form input{
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+.submit-biljett{
+    margin-top: 10px;
+    padding: 12px;
+    background-color: yellowgreen;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.submit-biljett:hover{
+    background-color: green;
+}
+
+.footer{
+    color: rgb(32, 96, 32);
+}
